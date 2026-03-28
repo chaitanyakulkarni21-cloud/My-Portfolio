@@ -30,8 +30,8 @@ const Home = () => {
               <div className="home-buttons">
                 <a
                   className="btn btn-cv"
-                  href="/Chaitanya.pdf"
-                  download="Chaitanya_Resume.pdf"
+                  href="/chaitanya.pdf"
+                  download="chaitanya_resume.pdf"
                 >
                   My Resume
                 </a>
